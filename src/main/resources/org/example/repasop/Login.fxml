@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="434.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.repasop.LoginController">
+   <children>
+      <Label layoutX="193.0" layoutY="35.0" text="Login" />
+      <VBox layoutX="121.0" layoutY="82.0" prefHeight="172.0" prefWidth="196.0" spacing="15.0">
+         <children>
+            <Label text="Usuario" />
+            <TextField fx:id="txUsuario" />
+            <Label text="contraseña" />
+            <TextField fx:id="txtClave" />
+            <Button mnemonicParsing="false" onAction="#btnAcesso" text="Acceso" />
+         </children>
+      </VBox>
+      <Label fx:id="lblError" layoutX="93.0" layoutY="273.0" prefHeight="17.0" prefWidth="258.0" />
+   </children>
+</AnchorPane>
